@@ -1,4 +1,4 @@
 DscResources:
 - AADApplication
 - AADSecurityDefaults
-- AADGroupSettings
+- AADGroupsSettings
