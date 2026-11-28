@@ -68,7 +68,7 @@
     'Microsoft.Graph.Users'                        = '2.41.1'
 
     # Microsoft365DSC
-    Microsoft365DSC                                = '2.26.1021.1'
+    Microsoft365DSC                                = '2.26.1028.1'
 
     <#
         To update Microsoft365DSC and its dependencies, do the following steps:
@@ -94,7 +94,7 @@
     'Az.Security'                                  = '1.8.0'
     'Az.SecurityInsights'                          = '3.2.1'
     'DSCParser'                                    = '3.1.0.7'
-    'M365DSC.mgx'                                  = '2.1.9'
+    'M365DSC.mgx'                                  = '2.1.10'
     'M365DSC.PSDesiredStateConfiguration'          = '3.1.10'
     'ExchangeOnlineManagement'                     = '3.9.2'
     'Microsoft.Graph.Authentication'               = '2.41.1'
